@@ -1,0 +1,1 @@
+n 6 OK Prop5. leaves {'Z': 3, 'N': 1} min(bound-U) 0.0913895665561848 U 1.8123675

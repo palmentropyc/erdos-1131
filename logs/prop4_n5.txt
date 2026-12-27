@@ -1,0 +1,1 @@
+n 5 OK Prop4 rigorous. width 3.8e-119 nodes ['0.6363260164472385900048'] I* in 1.77260933995372178324 1.77260933995372178324 U-I*=1.60e-07 (k, lower bound of quotient, pieces) [(2, 0.015078, 9), (3, 0.064776, 11)] max -H''(x_k) sign via q ok

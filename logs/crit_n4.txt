@@ -1,0 +1,4 @@
+n=4 U=1.710758400 gap=0.081650 rho=0.008 N0 centre: -0.43066502 0.43066502
+  injective on N0: yes (off/diag 0.274)
+  gap 246  value 841  gradient 43  in N0 1  empty 961  split 44  undecided 0
+  CONFIRMED: at most one critical point with I <= U, inside N0

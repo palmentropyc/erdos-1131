@@ -1,0 +1,1 @@
+n=4: ACCEPTED  value 1.7107581074011449036, 0 kernel leaves, least bound None, 4000 random systems ok, division remainder 5.1e-61, matches the published n = 4 cubics

@@ -1,0 +1,3 @@
+n=5: VERIFIED  I* = 1.772609339953721783240163  (width 1.3e-56)
+   positive interior nodes: 0.6363260164472385900048469
+   leaves {'N': 1, 'Z': 2, 'E': 0, 'split': 2}, smallest kernel bound / U = 1.2163590058284055, Part A pieces 62, 0.1 s

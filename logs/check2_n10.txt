@@ -1,0 +1,1 @@
+n=10: ACCEPTED  value 1.8891590427588837137, 46 kernel leaves, least bound 1.8892606212965481, 3845 random systems ok, division remainder 6.9e-56

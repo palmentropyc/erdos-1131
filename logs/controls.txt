@@ -1,0 +1,8 @@
+ok  unchanged: n=8: VERIFIED  I* = 1.860727826822341537918749  (width 4.4e-51) | n=8: ACCEPTED  value 1.8607278268223415379, 16 kernel leaves, least bo
+ok  one kernel entry changed: NOT VERIFIED: bound c_2 of a kernel leaf | REJECTED: c_k is not an upper bound
+ok  one bound c_k lowered by 1 per cent: NOT VERIFIED: bound c_7 of a kernel leaf | REJECTED: c_k is not an upper bound
+ok  U below the optimum: NOT VERIFIED: I(x*) < U | REJECTED: U is not above the value at x*
+ok  U too large: NOT VERIFIED: kernel leaf does not reach U | REJECTED: bound does not exceed U
+ok  region N enlarged: NOT VERIFIED: H* <= H*(x_k) near t=-0.7673616409303874 for k=2 | REJECTED: H* <= H*(x_2) fails on J_2
+ok  kernel leaf replaced by N: NOT VERIFIED: 'N' leaf outside region | REJECTED: bad leaf N
+ok  kernel leaf replaced by empty: NOT VERIFIED: box marked empty is not empty | REJECTED: bad leaf E
