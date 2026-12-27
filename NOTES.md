@@ -24,5 +24,5 @@
 
 ## After the first referee report (27 Dec 2026)
 - The search above had missed S. Schubr's paper on Zenodo (doi:10.5281/zenodo.24800873): n = 5, 6, 7 with uniqueness and symmetric n = 8. The claims were cut down to n = 8 (all systems), 9, 10; the rest is presented as an independent proof.
-- DataCite and OpenAlex queries of 27 Dec ("1131" with Erdős; the four authors; interpolation, nodes, minimiser): nothing for general n = 8, 9 or 10. A record titled only "1131" (doi:10.5281/zenodo.24967691, A. Henriksson) has no description, so its content is unknown to us.
+- DataCite queries of 27 Dec (OpenAlex refused every request that day, HTTP 429) ("1131" with Erdős; the four authors; interpolation, nodes, minimiser): nothing for general n = 8, 9 or 10. A record titled only "1131" (doi:10.5281/zenodo.24967691, A. Henriksson) has no description, so its content is unknown to us.
 - `prop4.py` and `prop5.py` of the referee were added.

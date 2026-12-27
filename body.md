@@ -10,7 +10,7 @@
 - n=9: 0.35514962402944, 0.66490232759339, 0.88963272219559; I = 1.876570775568593
 - n=10: 0.16180520903463, 0.46873165269893, 0.72732216446096, 0.91088418769135; I = 1.889159042758883
 
-For n = 8 the value is already in Schubr's paper; the new part is that symmetry is proved, not assumed. We found no earlier proof for these three cases (arXiv, DataCite, OpenAlex, web, 27 December 2026). The same method gives an independent, shorter proof for n = 5, 6, 7.
+For n = 8 the value is already in Schubr's paper; the new part is that symmetry is proved, not assumed. We found no earlier proof for these three cases (arXiv, DataCite, GitHub, web, 27 December 2026). The same method gives an independent, shorter proof for n = 5, 6, 7.
 
 **Method.** (1) For any polynomial Z(t,s) of degree < n in each variable, with H(t) = ∫Z(t,s)²ds and τ = ∫Z(s,s)ds, interpolation and Cauchy–Schwarz give τ² ≤ I(x)·∑H(x_k) for every node system. (2) Take Z = ∑ l*_k(t) l*_k(s) from the candidate x*. Then ∑H*(x*_k) = I(x*), and I(x) ≥ I(x*) for every system with ∑H*(x_k) ≤ ∑H*(x*_k), with equality only at x*. An interval computation shows that this covers a large explicit region N: the systems whose left-half nodes satisfy x_k ≤ r_k, with rational r_k > x*_k, and whose right-half nodes satisfy the mirrored condition. (3) The ordered systems outside N are covered by 16, 28, 46 boxes for n = 8, 9, 10. On each box one integer matrix Z gives I > I* by (1), checked in exact rational arithmetic.
 
